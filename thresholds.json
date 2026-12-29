@@ -4,29 +4,29 @@
   "method": "adaptive_q80_rolling_180d",
   "window_days": 180,
   "quantile": 0.8,
-  "updated_at_utc": "2026-12-28T11:29:55.546858Z",
-  "history_through_utc": "2026-12-27T23:55:00Z",
+  "updated_at_utc": "2026-12-29T10:58:16.431952Z",
+  "history_through_utc": "2026-12-28T23:55:00Z",
   "status": "ok",
   "symbols": {
     "HYPEUSDT": {
-      "threshold": 0.8773025421387791,
+      "threshold": 0.8844132840749866,
       "history_points": 51838,
-      "history_through_utc": "2026-12-27T23:55:00Z"
+      "history_through_utc": "2026-12-28T23:55:00Z"
     },
     "PENDLEUSDT": {
       "threshold": 1.5572782209298688,
       "history_points": 51838,
-      "history_through_utc": "2026-12-27T23:55:00Z"
+      "history_through_utc": "2026-12-28T23:55:00Z"
     },
     "ONDOUSDT": {
       "threshold": 0.8446473610802042,
       "history_points": 51838,
-      "history_through_utc": "2026-12-27T23:55:00Z"
+      "history_through_utc": "2026-12-28T23:55:00Z"
     },
     "WIFUSDT": {
-      "threshold": 1.0853633852050926,
+      "threshold": 1.0865211613311936,
       "history_points": 51838,
-      "history_through_utc": "2026-12-27T23:55:00Z"
+      "history_through_utc": "2026-12-28T23:55:00Z"
     }
   }
 }
